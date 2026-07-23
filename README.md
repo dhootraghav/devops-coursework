@@ -1,0 +1,7 @@
+# DevOps Coursework
+
+This repository contains the DevOps coursework assignments.
+
+## Assignment 1
+
+Git Setup and Basic Workflow.
