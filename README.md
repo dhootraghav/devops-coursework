@@ -1,4 +1,4 @@
-# DevOps Coursework
+# DevOps Coursework - Collaboration Exercise
 
 This repository contains the DevOps coursework assignments.
 
