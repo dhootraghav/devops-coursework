@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: raghav-web-deployment
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: raghav-web
+  template:
+    metadata:
+      labels:
+        app: raghav-web
+    spec:
+      containers:
+        - name: web
+          image: raghav-flask-app:assignment-10
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 5000

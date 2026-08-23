@@ -1,0 +1,27 @@
+pipeline {
+  agent any
+
+  parameters {
+    string(name: 'GREETING_NAME', defaultValue: 'World', description: 'Name included in the greeting')
+  }
+
+  stages {
+    stage('Checkout source') {
+      steps {
+        git branch: 'main', url: 'https://github.com/dhootraghav/devops-coursework.git'
+      }
+    }
+    stage('Greeting') {
+      steps {
+        echo "Hello, ${params.GREETING_NAME}!"
+      }
+    }
+    stage('Build Docker image') {
+      steps {
+        dir('Assignment - 08/my-flask-app') {
+          sh 'docker build -t raghav-flask-app:jenkins-${BUILD_NUMBER} .'
+        }
+      }
+    }
+  }
+}

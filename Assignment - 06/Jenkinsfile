@@ -1,0 +1,17 @@
+pipeline {
+  agent any
+
+  stages {
+    stage('Checkout source') {
+      steps {
+        git branch: 'main', url: 'https://github.com/dhootraghav/devops-coursework.git'
+      }
+    }
+    stage('Verify repository') {
+      steps {
+        sh 'echo "Hello from the declarative pipeline"'
+        sh 'sed -n "1,80p" README.md'
+      }
+    }
+  }
+}

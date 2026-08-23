@@ -1,0 +1,25 @@
+pipeline {
+  agent any
+
+  parameters {
+    string(name: 'GREETING_NAME', defaultValue: 'World', description: 'Name included in the greeting')
+  }
+
+  stages {
+    stage('Checkout source') {
+      steps {
+        git branch: 'main', url: 'https://github.com/dhootraghav/devops-coursework.git'
+      }
+    }
+    stage('Greeting') {
+      steps {
+        echo "Hello, ${params.GREETING_NAME}!"
+      }
+    }
+    stage('Verify repository') {
+      steps {
+        sh 'sed -n "1,80p" README.md'
+      }
+    }
+  }
+}

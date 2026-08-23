@@ -1,0 +1,3 @@
+.DS_Store
+Assignment - 15/my-terraform-iac/.terraform/
+Assignment - 15/my-terraform-iac/*.tfstate*
