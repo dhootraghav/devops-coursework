@@ -9,5 +9,5 @@ terraform {
 
 resource "local_file" "coursework_note" {
   filename = "${path.module}/example.txt"
-  content  = "Hello from Raghav's Terraform IaC assignment!"
+  content  = "Terraform reconciled this updated DevOps coursework note."
 }
