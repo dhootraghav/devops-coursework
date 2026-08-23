@@ -1,4 +1,4 @@
-# DevOps Coursework
+# DevOps Coursework - Semester VII
 
 This repository contains the DevOps coursework assignments.
 
