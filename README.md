@@ -1,4 +1,4 @@
-# DevOps Coursework - Semester VII
+# DevOps Coursework - Semester VII Collaboration Exercise
 
 This repository contains the DevOps coursework assignments.
 
